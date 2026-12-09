@@ -21,8 +21,7 @@ This repository contains my JavaScript learning journey, including daily exercis
 | Day | Topics |
 |---|---|
 | Day 1 | JavaScript Basics |
-| Day 2 | Conditional Statements |
-| Day 3 | Loops and Functions |
+| Day 2 | Conditional Statements, Loops and Functionis|
 
 ## How to Run
 1. Clone this repository.
